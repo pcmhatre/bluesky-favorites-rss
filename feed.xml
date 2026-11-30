@@ -5,8 +5,16 @@
     <link>https://bsky.app/profile/patrix99.bsky.social</link>
     <description>Posts liked by patrix99.bsky.social on Bluesky</description>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 18:26:26 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 00:35:50 +0000</lastBuildDate>
     <atom:link href="https://bsky.app/profile/patrix99.bsky.social" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I know tons of people who can start lots of promising projects but never finish them. And in the…</title>
+      <link>https://bsky.app/profile/mbkplus.bsky.social/post/3n3hwxmgapc2p</link>
+      <guid isPermaLink="true">https://bsky.app/profile/mbkplus.bsky.social/post/3n3hwxmgapc2p</guid>
+      <pubDate>Sun, 29 Nov 2026 19:23:41 +0000</pubDate>
+      <author>mbkplus.bsky.social (Mike Boylan-Kolchin)</author>
+      <description>I know tons of people who can start lots of promising projects but never finish them. And in the end, they’re never successful because a huge part of the creativity (and overall value) is in the execution.</description>
+    </item>
     <item>
       <title>Based on current race margins, GOPs would have had to swing 121,965 votes across 6 states to hold…</title>
       <link>https://bsky.app/profile/tbonier.bsky.social/post/3mznqrewfrs25</link>
@@ -861,14 +869,6 @@ America, please don’t treat this election as normal politics.</description>
       <pubDate>Fri, 16 Feb 2024 15:37:21 +0000</pubDate>
       <author>aidanmoher.com (Aidan Moher)</author>
       <description>The first draft is for telling yourself the story, revisions are for telling your readers.</description>
-    </item>
-    <item>
-      <title>Deep state be deep statin’</title>
-      <link>https://bsky.app/profile/anildash.com/post/3kl6ukuoz3b2i</link>
-      <guid isPermaLink="true">https://bsky.app/profile/anildash.com/post/3kl6ukuoz3b2i</guid>
-      <pubDate>Mon, 12 Feb 2024 03:11:18 +0000</pubDate>
-      <author>anildash.com (Anil Dash)</author>
-      <description>Deep state be deep statin’</description>
     </item>
   </channel>
 </rss>
