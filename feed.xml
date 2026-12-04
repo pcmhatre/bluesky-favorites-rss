@@ -5,8 +5,16 @@
     <link>https://bsky.app/profile/patrix99.bsky.social</link>
     <description>Posts liked by patrix99.bsky.social on Bluesky</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 11:51:04 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:27:49 +0000</lastBuildDate>
     <atom:link href="https://bsky.app/profile/patrix99.bsky.social" rel="self" type="application/rss+xml"/>
+    <item>
+      <title>I guess my view could be summarized as "the product is not the purpose" or something similar. The…</title>
+      <link>https://bsky.app/profile/mbkplus.bsky.social/post/3n3rikcruyt2x</link>
+      <guid isPermaLink="true">https://bsky.app/profile/mbkplus.bsky.social/post/3n3rikcruyt2x</guid>
+      <pubDate>Thu, 03 Dec 2026 14:32:20 +0000</pubDate>
+      <author>mbkplus.bsky.social (Mike Boylan-Kolchin)</author>
+      <description>I guess my view could be summarized as "the product is not the purpose" or something similar. The point isn't to write a paper, it's to gain the understanding that allows you to write the paper and to codify that in a paper *and in discussions with other scientists* that move the field forward.</description>
+    </item>
     <item>
       <title>soldier: what are you writing in? colonel: my jolonel</title>
       <link>https://bsky.app/profile/pleasebegneiss.bsky.social/post/3n3qazv5twc2z</link>
@@ -861,16 +869,6 @@ My perceptions could be off. Any real data, polisky
 sociology?
 
 context: AOC vid</description>
-    </item>
-    <item>
-      <title>They’re not even bothering to hide it now: Jack Posobiec at CPAC: “Welcome to the end of democracy.…</title>
-      <link>https://bsky.app/profile/chadbourn.bsky.social/post/3klzzf32o5k2z</link>
-      <guid isPermaLink="true">https://bsky.app/profile/chadbourn.bsky.social/post/3klzzf32o5k2z</guid>
-      <pubDate>Thu, 22 Feb 2024 22:19:25 +0000</pubDate>
-      <author>chadbourn.bsky.social (Mark Chadbourn)</author>
-      <description>They’re not even bothering to hide it now: Jack Posobiec at CPAC: “Welcome to the end of democracy. We are here to overthrow it completely. We didn’t get all the way there on Jan. 6, but we will endeavor to get rid of it.”
-
-America, please don’t treat this election as normal politics.</description>
     </item>
   </channel>
 </rss>
